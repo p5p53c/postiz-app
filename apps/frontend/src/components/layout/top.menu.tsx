@@ -102,6 +102,27 @@ export const useMenuItem = () => {
       ),
       path: '/media',
     },
+    {
+      name: 'Brunch',
+      icon: (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="20"
+          height="21"
+          viewBox="0 0 20 21"
+          fill="none"
+        >
+          <path
+            d="M4 8.5h12M6.5 8.5V6.2c0-.94.76-1.7 1.7-1.7h3.6c.94 0 1.7.76 1.7 1.7v2.3M5.2 8.5l.7 8.2c.06.72.66 1.3 1.4 1.3h5.4c.74 0 1.34-.58 1.4-1.3l.7-8.2"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      ),
+      path: '/brunch',
+    },
   ] satisfies MenuItemInterface[] as MenuItemInterface[];
 
   const secondMenu = [

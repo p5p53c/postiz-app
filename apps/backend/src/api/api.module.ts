@@ -56,6 +56,8 @@ import { FarcasterProvider } from '@gitroom/backend/services/auth/providers/farc
 import { WalletProvider } from '@gitroom/backend/services/auth/providers/wallet.provider';
 import { OauthProvider } from '@gitroom/backend/services/auth/providers/oauth.provider';
 import { StripeController } from '@gitroom/backend/api/routes/stripe.controller';
+import { BrunchController } from '@gitroom/backend/api/routes/brunch.controller';
+import { BrunchPublicController } from '@gitroom/backend/api/routes/brunch.public.controller';
 
 const authenticatedController = [
   UsersController,
@@ -78,6 +80,7 @@ const authenticatedController = [
   OAuthAuthorizedController,
   AnnouncementsController,
   AdminController,
+  BrunchController,
 ];
 @Module({
   imports: [UploadModule],
@@ -94,6 +97,7 @@ const authenticatedController = [
         StripeController,
         AuthController,
         PublicController,
+        BrunchPublicController,
         MonitorController,
         EnterpriseController,
         NoAuthIntegrationsController,
