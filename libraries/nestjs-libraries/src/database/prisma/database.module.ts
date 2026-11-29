@@ -54,6 +54,9 @@ import { ErrorsRepository } from '@gitroom/nestjs-libraries/database/prisma/erro
 import { ErrorsService } from '@gitroom/nestjs-libraries/database/prisma/errors/errors.service';
 import { AdminStatsRepository } from '@gitroom/nestjs-libraries/database/prisma/admin-stats/admin-stats.repository';
 import { AdminStatsService } from '@gitroom/nestjs-libraries/database/prisma/admin-stats/admin-stats.service';
+import { BrunchRepository } from '@gitroom/nestjs-libraries/database/prisma/brunch/brunch.repository';
+import { BrunchService } from '@gitroom/nestjs-libraries/brunch/brunch.service';
+import { BrunchPublisher } from '@gitroom/nestjs-libraries/brunch/publisher';
 
 @Global()
 @Module({
@@ -117,6 +120,9 @@ import { AdminStatsService } from '@gitroom/nestjs-libraries/database/prisma/adm
     ErrorsService,
     AdminStatsRepository,
     AdminStatsService,
+    BrunchRepository,
+    BrunchPublisher,
+    BrunchService,
   ],
   get exports() {
     return this.providers;
